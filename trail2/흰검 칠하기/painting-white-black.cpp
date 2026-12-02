@@ -15,7 +15,6 @@ void sol() {
     for(int i = 0; i<N; i++) {
         int x;
         char dir;
-
         cin >> x >> dir;
 
         if(dir == 'L') {
@@ -34,17 +33,16 @@ void sol() {
             }
             location--;
         }
-    }
+    }  
 
     int white = 0, black = 0, grey = 0;
     for(int i = 0; i<200001; i++) {
-        if(whiteCnt[i]>1 && blackCnt[i]>1) grey++;
+        if(whiteCnt[i] > 1 && blackCnt[i] > 1) grey++;
         else if(tile[i] == 2) black++;
-        else if(tile[i] == 1) white++;
+        else if(tile[i] == 1) white++; 
     }
 
     cout << white << " " << black << " " << grey << endl;
-
 }
 
 int main() {
